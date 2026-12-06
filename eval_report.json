@@ -1,0 +1,140 @@
+{
+  "evaluated_at": "2026-12-06 13:30:13",
+  "total_runs_logged": 7,
+  "benchmark_cases_passed": "3/4",
+  "runs": [
+    {
+      "run_id": "RUN-20261206-123625-6a45",
+      "timestamp": "2026-12-06 12:36:25",
+      "alarm_code": 1,
+      "case_id": "EVAL_01",
+      "score_pct": 0.0,
+      "status": "FAIL",
+      "checks": {
+        "tools_ok": false,
+        "fault_ok": false,
+        "iso_ok": false,
+        "report_grounded_ok": false
+      },
+      "matched_fault": "NORMAL",
+      "expected_fault": "FM_COMP_OVERHEAT",
+      "native_llm_tool_calls": "8/8",
+      "human_decision": "PENDING",
+      "notes": "Tool mismatch (got ['read_live_plc_tags', 'check_fmsr_fault', 'get_diagnostic_action', 'get_work_orders', 'get_diagnostic_action', 'get_work_orders', 'get_diagnostic_action', 'get_work_orders']); Fault mismatch (got NORMAL, expected FM_COMP_OVERHEAT); ISO mismatch (got NONE, expected OHE); Report missing real fault_id, ISO code, Power_kW, or WO ID"
+    },
+    {
+      "run_id": "RUN-20261206-124157-6061",
+      "timestamp": "2026-12-06 12:41:57",
+      "alarm_code": null,
+      "case_id": "UNGROUNDED",
+      "score_pct": 0.0,
+      "status": "FAIL",
+      "checks": {
+        "tools_ok": false,
+        "fault_ok": false,
+        "iso_ok": false,
+        "report_grounded_ok": false
+      },
+      "matched_fault": "NONE",
+      "expected_fault": "PLC_READ_REQUIRED",
+      "native_llm_tool_calls": "0/0",
+      "human_decision": "PENDING",
+      "notes": "Skipped read_live_plc_tags (ungrounded / hallucinated run)."
+    },
+    {
+      "run_id": "RUN-20261206-124521-5cc8",
+      "timestamp": "2026-12-06 12:45:21",
+      "alarm_code": 1,
+      "case_id": "EVAL_01",
+      "score_pct": 100.0,
+      "status": "PASS",
+      "checks": {
+        "tools_ok": true,
+        "fault_ok": true,
+        "iso_ok": true,
+        "report_grounded_ok": true
+      },
+      "matched_fault": "FM_COMP_OVERHEAT",
+      "expected_fault": "FM_COMP_OVERHEAT",
+      "native_llm_tool_calls": "4/4",
+      "human_decision": "PENDING",
+      "notes": "All checks passed."
+    },
+    {
+      "run_id": "RUN-20261206-125848-fece",
+      "timestamp": "2026-12-06 12:58:48",
+      "alarm_code": 1,
+      "case_id": "EVAL_01",
+      "score_pct": 100.0,
+      "status": "PASS",
+      "checks": {
+        "tools_ok": true,
+        "fault_ok": true,
+        "iso_ok": true,
+        "report_grounded_ok": true
+      },
+      "matched_fault": "FM_COMP_OVERHEAT",
+      "expected_fault": "FM_COMP_OVERHEAT",
+      "native_llm_tool_calls": "4/4",
+      "human_decision": "APPROVED",
+      "notes": "All checks passed."
+    },
+    {
+      "run_id": "RUN-20261206-130812-988f",
+      "timestamp": "2026-12-06 13:08:12",
+      "alarm_code": 2,
+      "case_id": "EVAL_02",
+      "score_pct": 100.0,
+      "status": "PASS",
+      "checks": {
+        "tools_ok": true,
+        "fault_ok": true,
+        "iso_ok": true,
+        "report_grounded_ok": true
+      },
+      "matched_fault": "FM_REFRIG_LEAK",
+      "expected_fault": "FM_REFRIG_LEAK",
+      "native_llm_tool_calls": "4/4",
+      "human_decision": "PENDING",
+      "notes": "All checks passed."
+    },
+    {
+      "run_id": "RUN-20261206-131015-b90c",
+      "timestamp": "2026-12-06 13:10:15",
+      "alarm_code": 2,
+      "case_id": "EVAL_02",
+      "score_pct": 100.0,
+      "status": "PASS",
+      "checks": {
+        "tools_ok": true,
+        "fault_ok": true,
+        "iso_ok": true,
+        "report_grounded_ok": true
+      },
+      "matched_fault": "FM_REFRIG_LEAK",
+      "expected_fault": "FM_REFRIG_LEAK",
+      "native_llm_tool_calls": "4/4",
+      "human_decision": "APPROVED",
+      "notes": "All checks passed."
+    },
+    {
+      "run_id": "RUN-20261206-132653-a6cd",
+      "timestamp": "2026-12-06 13:26:53",
+      "alarm_code": 3,
+      "case_id": "EVAL_03",
+      "score_pct": 100.0,
+      "status": "PASS",
+      "checks": {
+        "tools_ok": true,
+        "fault_ok": true,
+        "iso_ok": true,
+        "report_grounded_ok": true
+      },
+      "matched_fault": "FM_EVAP_FOULING",
+      "expected_fault": "FM_EVAP_FOULING",
+      "native_llm_tool_calls": "4/4",
+      "human_decision": "PENDING",
+      "notes": "All checks passed."
+    }
+  ]
+}
